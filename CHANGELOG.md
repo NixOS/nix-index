@@ -1,6 +1,14 @@
-## 0.1.12 [Unreleased]
+## Unreleased
 ### Added
 ### Fixed
+### Changed
+
+## 0.1.12
+### Added
+### Fixed
+
+* Drop `coqPackages` from extra scopes. (#333)
+
 ### Changed
 
 ## 0.1.11
