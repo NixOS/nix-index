@@ -33,7 +33,12 @@
             lockFile = ./Cargo.lock;
           };
 
-          buildInputs = [ sqlite ];
+          nativeBuildInputs = [ pkg-config ];
+
+          buildInputs = [
+            sqlite
+            zstd
+          ];
 
           postInstall = ''
             substituteInPlace command-not-found.sh \
