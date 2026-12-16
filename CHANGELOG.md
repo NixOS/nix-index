@@ -1,7 +1,8 @@
-## Unreleased
-### Added
+## 0.1.13
 ### Fixed
-### Changed
+
+* Fix build for NixOS 26.11 and current unstable. ([#338](https://github.com/NixOS/nix-index/pull/338))
+* Fixed some security vulnerabilities by upgrading dependencies. ([`b9cda56`](https://github.com/NixOS/nix-index/commit/b9cda5683125d7cc57abd3008755f6b7099e86dc))
 
 ## 0.1.12
 ### Added
