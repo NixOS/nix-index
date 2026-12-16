@@ -36,6 +36,7 @@
           nativeBuildInputs = [ pkg-config ];
 
           buildInputs = [
+            aws-lc
             sqlite
             zstd
           ];
